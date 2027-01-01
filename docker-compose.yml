@@ -1,0 +1,6 @@
+# For running OnceOnly on your own laptop. The server uses the file in the infra repo.
+services:
+  onceonly:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
