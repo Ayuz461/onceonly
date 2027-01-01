@@ -15,4 +15,4 @@ ARG COMMIT=dev
 ENV COMMIT=$COMMIT
 
 EXPOSE 8000
-CMD ["uvicorn", "server.api:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "server.api:ap", "--host", "0.0.0.0", "--port", "8000"]
